@@ -12,11 +12,13 @@
 
 <p align="center"><img src="cards/contributions.svg" width="100%" alt="Contributions per month, streak, active days and busiest day"></p>
 
-<p align="center"><a href="https://github.com/Zenon-19/Flownest"><img src="cards/repo-1.svg" width="100%" alt="Flownest: AI-enabled CRM and client onboarding platform."></a></p>
+<p align="center"><a href="https://github.com/Zenon-19/Luna-AgencyDash"><img src="cards/repo-1.svg" width="100%" alt="Luna-AgencyDash: Orm / ERP — dashboard "></a></p>
 
-<p align="center"><a href="https://github.com/Zenon-19/Ikiru"><img src="cards/repo-2.svg" width="100%" alt="Ikiru: Task management with an AI assistant and productivity integrations."></a></p>
+<p align="center"><a href="https://github.com/Zenon-19/ElectronBot-updated-"><img src="cards/repo-2.svg" width="100%" alt="ElectronBot-updated-: working on personal desktop and development"></a></p>
 
-<p align="center"><a href="https://github.com/Zenon-19/AortaML"><img src="cards/repo-3.svg" width="100%" alt="AortaML: Heart disease prediction using machine learning."></a></p>
+<p align="center"><a href="https://github.com/Zenon-19/Vaani-AI-"><img src="cards/repo-3.svg" width="100%" alt="Vaani-AI-: **Vaani AI** is an AI-powered conversation analysis platform that helps users understand Hinglish, Hindi, and English conversations through audio transcription and intelligent analysis. It evaluates both sides of a disagreement, identifies valid arguments, logical inconsistencies, and communication patterns, and generates balanced verdicts with evi"></a></p>
+
+<p align="center"><a href="https://github.com/Zenon-19/qwen-code"><img src="cards/repo-4.svg" width="100%" alt="qwen-code: An open-source AI coding agent that lives in your terminal."></a></p>
 
 <p align="center"><img src="cards/graph.svg" width="100%" alt="Contribution graph"></p>
 

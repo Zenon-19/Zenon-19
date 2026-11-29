@@ -1,36 +1,8 @@
 {
   "login": "Zenon-19",
-  "generated": "2026-11-28T20:17:19Z",
-  "total": 68,
+  "generated": "2026-11-29T07:40:23Z",
+  "total": 71,
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1486,10 +1458,69 @@
     {
       "date": "2026-11-28",
       "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 3
     }
   ],
-  "pinned": [],
+  "pinned": [
+    {
+      "name": "Luna-AgencyDash",
+      "description": "Orm / ERP — dashboard ",
+      "url": "https://github.com/Zenon-19/Luna-AgencyDash",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "color": "#3178c6"
+    },
+    {
+      "name": "ElectronBot-updated-",
+      "description": "working on personal desktop and development",
+      "url": "https://github.com/Zenon-19/ElectronBot-updated-",
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "color": "#555555"
+    },
+    {
+      "name": "Vaani-AI-",
+      "description": "**Vaani AI** is an AI-powered conversation analysis platform that helps users understand Hinglish, Hindi, and English conversations through audio transcription and intelligent analysis. It evaluates both sides of a disagreement, identifies valid arguments, logical inconsistencies, and communication patterns, and generates balanced verdicts with evi",
+      "url": "https://github.com/Zenon-19/Vaani-AI-",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "color": "#3178c6"
+    },
+    {
+      "name": "qwen-code",
+      "description": "An open-source AI coding agent that lives in your terminal.",
+      "url": "https://github.com/Zenon-19/qwen-code",
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "color": "#3178c6"
+    }
+  ],
   "recent": [
+    {
+      "name": "Luna-AgencyDash",
+      "description": "Orm / ERP — dashboard ",
+      "url": "https://github.com/Zenon-19/Luna-AgencyDash",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "color": "#3178c6"
+    },
+    {
+      "name": "qwen-code",
+      "description": "An open-source AI coding agent that lives in your terminal.",
+      "url": "https://github.com/Zenon-19/qwen-code",
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "color": "#3178c6"
+    },
     {
       "name": "Zenon-19",
       "description": "my personal repo",
@@ -1498,15 +1529,6 @@
       "forks": 0,
       "language": "Python",
       "color": "#3572A5"
-    },
-    {
-      "name": "Luna-repo-",
-      "description": "Orm / ERP — dashboard ",
-      "url": "https://github.com/Zenon-19/Luna-repo-",
-      "stars": 0,
-      "forks": 0,
-      "language": "TypeScript",
-      "color": "#3178c6"
     },
     {
       "name": "toka-App-",
