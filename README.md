@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="ZENON-19 — Anime x Code" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Zenon — Founder & Developer, PysDev Studio" width="100%" />
 
 <br />
 
@@ -10,17 +10,55 @@
 
 <img src="./assets/divider-cyber.svg" alt="" width="100%" />
 
-<img src="./assets/identity-card.svg" alt="THE OTAKU BEHIND THE PIXELS." width="100%" />
+<p align="left"><code>SEC.01 // ABOUT</code></p>
 
-<br />
+## LAKSHYA LOHANI // AKA ZENON.
 
-<img src="./assets/divider-cyber.svg" alt="" width="100%" />
+**Founder & Developer · Founder of PysDev Studio**
 
-<p align="left"><code>SEC.02 // QUEST LOG</code></p>
+<sub><em>I build intelligent systems, AI-powered agents and workflow automation that help businesses run faster and smarter — turning complex processes into automated experiences.</em></sub>
 
-## MY QUEST LOG.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🤖 AI &amp; AGENTS</h4>
+      <p>Designing AI-powered agents and integrating LLMs into real business processes — practical AI that bridges the gap between research and real-world use.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>⚙️ AUTOMATION</h4>
+      <p>Building scalable workflows with <code>Python</code>, <code>n8n</code>, <code>APIs</code> and modern AI frameworks to streamline operations and improve efficiency.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🚀 FOUNDER</h4>
+      <p>Owning the vision, product, technical architecture, business strategy and execution at PysDev Studio.</p>
+    </td>
+  </tr>
+</table>
 
-<sub><em>Not just a list of repositories — a gallery of the worlds I have built.</em></sub>
+<p align="center">
+  <a href="https://vibe-coding-portfolio.ai.studio/"><img src="https://img.shields.io/badge/PORTFOLIO-vibe--coding--portfolio.ai.studio-FF4D8D?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF&labelColor=09101F" alt="Portfolio website" /></a>
+</p>
+
+<p align="left"><code>SEC.01b // FOUNDER LOG</code></p>
+
+## PYSDEV STUDIO.
+
+| | |
+|---|---|
+| **Venture** | PysDev Studio — AI automation-focused studio |
+| **What we build** | Intelligent systems, AI-powered agents and workflow automation solutions |
+| **Role** | Founder — vision, product development, technical architecture, business strategy, execution |
+| **Stack** | Python · n8n · APIs · LLMs · modern AI frameworks |
+| **Focus** | AI engineering · autonomous agents · emerging technologies · real-world business applications |
+| **Looking for** | [clients · collaborators · partnerships — edit this] |
+
+
+
+<p align="left"><code>SEC.02 // PROJECTS</code></p>
+
+## WHAT I'M BUILDING.
+
+<sub><em>Not just a list of repositories — a selection of things I have shipped, shaped or started.</em></sub>
 
 <br />
 
@@ -108,11 +146,11 @@
 
 <img src="./assets/divider-cyber.svg" alt="" width="100%" />
 
-<p align="left"><code>SEC.03 // TRAINING ARC · EXPERIMENTS &amp; PROTOTYPES</code></p>
+<p align="left"><code>SEC.03 // LAB · EXPERIMENTS &amp; PROTOTYPES</code></p>
 
-## TRAINING ARC.
+## THE LAB.
 
-<sub><em>Unfinished prototypes and experiments — where the real levelling up happens.</em></sub>
+<sub><em>Prototypes, experiments and half-finished ideas — where the next product usually starts.</em></sub>
 
 <br />
 
@@ -159,15 +197,19 @@
 
 <img src="./assets/divider-cyber.svg" alt="" width="100%" />
 
-<img src="./assets/tech-arsenal.svg" alt="MY JUTSU ARSENAL." width="100%" />
+<p align="left"><code>SEC.04 // TECH STACK</code></p>
 
-<br />
+## STACK.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,git,github,vscode,vercel" alt="Tech stack" />
+</p>
 
 <img src="./assets/divider-cyber.svg" alt="" width="100%" />
 
-<p align="left"><code>SEC.05 // POWER LEVEL · LIVE TELEMETRY</code></p>
+<p align="left"><code>SEC.05 // LIVE STATS</code></p>
 
-## POWER LEVEL.
+## BY THE NUMBERS.
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/Zenon-19?label=FOLLOWERS&style=for-the-badge&color=00F5FF&labelColor=09101F" alt="Followers" />
@@ -212,30 +254,37 @@
 
 <img src="./assets/divider-cyber.svg" alt="" width="100%" />
 
-<p align="left"><code>SEC.07 // SECRET TECHNIQUE · ROOT SHELL</code></p>
+<p align="left"><code>SEC.07 // WHOAMI</code></p>
 
-<img src="./assets/secret-terminal.svg" alt="Secret terminal" width="100%" />
+```bash
+$ whoami
+lakshya-lohani aka zenon — founder & developer @ PysDev Studio
 
-<br />
+$ current_focus
+AI agents · workflow automation · intelligent business systems
+
+$ status
+open to collabs, projects and good conversations ▮
+```
 
 <img src="./assets/divider-cyber.svg" alt="" width="100%" />
 
-<img src="./assets/connect-hub.svg" alt="JOIN MY GUILD." width="100%" />
+## LET'S BUILD SOMETHING.
 
-<br />
+<p align="center"><sub>Open to AI automation projects, collaborations and partnerships.</sub></p>
 
 <p align="center">
-  <a href="https://github.com/Zenon-19"><img src="https://img.shields.io/badge/GITHUB-@Zenon-19-00F5FF?style=for-the-badge&logo=github&logoColor=050811&labelColor=09101F" alt="GitHub" /></a>
+  <a href="https://vibe-coding-portfolio.ai.studio/"><img src="https://img.shields.io/badge/WEBSITE-PORTFOLIO-FF4D8D?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF&labelColor=09101F" alt="Website" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Zenon-19"><img src="https://img.shields.io/badge/GITHUB-@Zenon--19-00F5FF?style=for-the-badge&logo=github&logoColor=050811&labelColor=09101F" alt="GitHub" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-Lakshya%20Lohani-A855F7?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=09101F" alt="LinkedIn" /></a>
   &nbsp;&nbsp;
   <a href="https://www.instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/INSTAGRAM-@YOUR__HANDLE-FF4D8D?style=for-the-badge&logo=instagram&logoColor=FFFFFF&labelColor=09101F" alt="Instagram" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-YOUR%20NAME-A855F7?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=09101F" alt="LinkedIn" /></a>
   &nbsp;&nbsp;
   <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/EMAIL-YOUR%20EMAIL-39FF88?style=for-the-badge&logo=gmail&logoColor=050811&labelColor=09101F" alt="Email" /></a>
 </p>
 
-<br />
-
-<img src="./assets/footer-banner.svg" alt="Welcome to ZENON.EXE" width="100%" />
+<p align="center"><sub><em>Intelligent systems. Real business impact. — PysDev Studio</em></sub></p>
 
 </div>
