@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
-<defs><linearGradient id="l"><stop offset="0" stop-color="#A855F7" stop-opacity="0"/><stop offset="0.35" stop-color="#A855F7"/><stop offset="0.5" stop-color="#FF4D8D"/><stop offset="0.65" stop-color="#A855F7"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></linearGradient></defs>
-<rect x="0" y="11" width="1200" height="2" fill="url(#l)"/><polygon points="600,3 609,12 600,21 591,12" fill="#FFB7D5"/><polygon points="570,12 576,8 582,12 576,16" fill="#A855F7"/><polygon points="618,12 624,8 630,12 624,16" fill="#A855F7"/>
-</svg>
