@@ -206,7 +206,7 @@
 
 <p align="left"><code>SEC.06 // CONTRIBUTION GRID · AUTOMATED VIA GITHUB ACTIONS</code></p>
 
-<img src="https://raw.githubusercontent.com/Zenon-19/Zenon-19/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%" />
+<img src="./assets/contribution-snake.svg" alt="Contribution snake" width="100%" />
 
 <br />
 
