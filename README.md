@@ -18,8 +18,10 @@
 
 <!--PINNED:START-->
 <p align="center">
-  <a href="https://github.com/Zenon-19"><img src="./assets/pinned/pin-1.svg" alt="your-first-pinned-repo" width="49%" /></a>
-  <a href="https://github.com/Zenon-19"><img src="./assets/pinned/pin-2.svg" alt="your-second-pinned-repo" width="49%" /></a>
+  <a href="https://github.com/Zenon-19/Luna-AgencyDash"><img src="./assets/pinned/pin-1.svg" alt="Luna-AgencyDash" width="49%" /></a>
+  <a href="https://github.com/Zenon-19/ElectronBot-updated-"><img src="./assets/pinned/pin-2.svg" alt="ElectronBot-updated-" width="49%" /></a>
+  <a href="https://github.com/Zenon-19/Vaani-AI-"><img src="./assets/pinned/pin-3.svg" alt="Vaani-AI-" width="49%" /></a>
+  <a href="https://github.com/Zenon-19/qwen-code"><img src="./assets/pinned/pin-4.svg" alt="qwen-code" width="49%" /></a>
 </p>
 <!--PINNED:END-->
 
