@@ -22,6 +22,8 @@
   <a href="https://github.com/Zenon-19/ElectronBot-updated-"><img src="./assets/pinned/pin-2.svg" alt="ElectronBot-updated-" width="49%" /></a>
   <a href="https://github.com/Zenon-19/Vaani-AI-"><img src="./assets/pinned/pin-3.svg" alt="Vaani-AI-" width="49%" /></a>
   <a href="https://github.com/Zenon-19/qwen-code"><img src="./assets/pinned/pin-4.svg" alt="qwen-code" width="49%" /></a>
+  <a href="https://github.com/Zenon-19/FINSTOCK"><img src="./assets/pinned/pin-5.svg" alt="FINSTOCK" width="49%" /></a>
+  <a href="https://github.com/Zenon-19/Natural-Language-to-API-Assistant"><img src="./assets/pinned/pin-6.svg" alt="Natural-Language-to-API-Assistant" width="49%" /></a>
 </p>
 <!--PINNED:END-->
 
