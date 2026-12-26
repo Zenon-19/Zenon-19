@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-ascii.svg" alt="Zenon — animated ASCII art hero" width="80%" />
+<img src="./assets/hero-ascii.svg" alt="Lakshya Lohani (Zenon), founder of PysDev Studio" width="100%" />
 
 <img src="./assets/divider-cyber.svg" alt="" width="100%" />
 
