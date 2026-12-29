@@ -7,7 +7,7 @@
 <img src="./assets/about-card.svg" alt="Lakshya Lohani aka Zenon — Founder and Developer" width="100%" />
 
 <p align="center">
-  <a href="https://vibe-coding-portfolio.ai.studio/"><img src="https://img.shields.io/badge/PORTFOLIO-vibe--coding--portfolio.ai.studio-FF4D8D?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF&labelColor=09101F" alt="Portfolio website" /></a>
+  <a href="https://vibe-coding2.ai.studio/"><img src="https://img.shields.io/badge/PORTFOLIO-vibe--coding--portfolio.ai.studio-FF4D8D?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF&labelColor=09101F" alt="Portfolio website" /></a>
 </p>
 
 <img src="./assets/founder-log.svg" alt="PysDev Studio — founder log" width="100%" />
@@ -73,7 +73,7 @@
 <img src="./assets/connect-hub.svg" alt="Let's build something" width="100%" />
 
 <p align="center">
-  <a href="https://vibe-coding-portfolio.ai.studio/"><img src="https://img.shields.io/badge/WEBSITE-PORTFOLIO-FF4D8D?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF&labelColor=09101F" alt="Website" /></a>
+  <a href="https://vibe-coding2.ai.studio/"><img src="https://img.shields.io/badge/WEBSITE-PORTFOLIO-FF4D8D?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF&labelColor=09101F" alt="Website" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/Zenon-19"><img src="https://img.shields.io/badge/GITHUB-@Zenon-19-00F5FF?style=for-the-badge&logo=github&logoColor=050811&labelColor=09101F" alt="GitHub" /></a>
   &nbsp;&nbsp;
